@@ -1,4 +1,3 @@
-#!/bin/sh
 set -eu
 BIN="/public/vector/Vector/vector"
 [ "$#" -eq 0 ] && exec "$BIN"
